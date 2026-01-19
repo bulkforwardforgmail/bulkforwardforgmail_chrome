@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - Bulk Forward for Gmail</title>
+  <meta name="description" content="Privacy Policy for Bulk Forward for Gmail Chrome Extension">
+  <link rel="icon" type="image/png" href="icon128.png">
+  <style>
+    :root {
+      --primary: #4285f4;
+      --text: #202124;
+      --text-muted: #5f6368;
+      --bg: #ffffff;
+      --bg-secondary: #f8f9fa;
+      --border: #dadce0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 18px;
+    }
+
+    .last-updated {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 40px 0 16px;
+      color: var(--text);
+    }
+
+    p {
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 0 0 16px 24px;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    strong {
+      font-weight: 600;
+    }
+
+    .highlight-box {
+      background: #e8f0fe;
+      border-left: 4px solid var(--primary);
+      padding: 20px 24px;
+      margin: 32px 0;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .highlight-box p {
+      margin-bottom: 0;
+    }
+
+    .byoc-box {
+      background: #e6f4ea;
+      border: 1px solid #34a853;
+      padding: 24px;
+      margin: 32px 0;
+      border-radius: 8px;
+    }
+
+    .byoc-box h3 {
+      color: #137333;
+      margin-bottom: 12px;
+      font-size: 18px;
+    }
+
+    .byoc-box ul {
+      margin-bottom: 0;
+    }
+
+    .section {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    footer p {
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 32px 16px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="icon128.png" alt="Bulk Forward for Gmail" class="logo">
+      <h1>Privacy Policy</h1>
+      <p class="subtitle">Bulk Forward for Gmail</p>
+      <p class="last-updated">Last updated: January 2025</p>
+    </header>
+
+    <main>
+      <div class="highlight-box">
+        <p><strong>Summary:</strong> Bulk Forward for Gmail does not collect, store, or transmit any of your personal data to external servers. All data stays on your device, and you control your own Google Cloud credentials.</p>
+      </div>
+
+      <section class="section">
+        <h2>Our Privacy-First Approach</h2>
+        <p>Bulk Forward for Gmail is built with a unique "Bring Your Own Credentials" (BYOC) model that maximizes your privacy and control.</p>
+        
+        <div class="byoc-box">
+          <h3>🔐 What BYOC Means For You</h3>
+          <ul>
+            <li><strong>You create your own Google Cloud project</strong> — Your credentials, your control</li>
+            <li><strong>We never see your OAuth tokens</strong> — Authentication happens between you and Google</li>
+            <li><strong>No middleman servers</strong> — Your browser talks directly to Gmail's API</li>
+            <li><strong>You can revoke access anytime</strong> — From your own Google Cloud Console</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Information We Do NOT Collect</h2>
+        <p>We want to be absolutely clear about what we don't do:</p>
+        <ul>
+          <li>We do NOT collect your email content, subjects, or attachments</li>
+          <li>We do NOT collect your Google account credentials</li>
+          <li>We do NOT collect your OAuth tokens or API keys</li>
+          <li>We do NOT collect your recipient email addresses</li>
+          <li>We do NOT track your usage or browsing activity</li>
+          <li>We do NOT operate any servers that receive your data</li>
+          <li>We do NOT use analytics or tracking scripts</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Data Stored Locally</h2>
+        <p>The extension stores the following data locally in your browser using Chrome's secure storage API:</p>
+        <ul>
+          <li><strong>Your Client ID</strong> — The Google Cloud OAuth Client ID you create and provide</li>
+          <li><strong>Saved recipients</strong> — Email addresses you choose to save for quick access</li>
+          <li><strong>Forward history</strong> — A log of your forwards (subject lines and recipients)</li>
+          <li><strong>Preferences</strong> — Theme choice, sound settings, and other options</li>
+        </ul>
+        <p>This data is stored only on your device and is never transmitted anywhere. Uninstalling the extension removes all stored data.</p>
+      </section>
+
+      <section class="section">
+        <h2>How Email Forwarding Works</h2>
+        <p>When you forward emails using this extension:</p>
+        <ul>
+          <li>The extension detects which emails you've selected in Gmail</li>
+          <li>Using YOUR Google Cloud credentials, it calls Gmail's official API</li>
+          <li>Gmail's servers (operated by Google) process the forward request</li>
+          <li>The emails are sent from YOUR Gmail account</li>
+        </ul>
+        <p>All communication is directly between your browser and Google's servers. We are not involved in the data flow.</p>
+      </section>
+
+      <section class="section">
+        <h2>Gmail API Permissions</h2>
+        <p>The extension requests the following Gmail API scopes through your own Google Cloud project:</p>
+        <ul>
+          <li><strong>gmail.readonly</strong> — Read emails you select for forwarding</li>
+          <li><strong>gmail.send</strong> — Send the forwarded emails</li>
+          <li><strong>gmail.modify</strong> — Apply labels and mark as read (optional features)</li>
+          <li><strong>userinfo.email</strong> — Show which account is connected</li>
+        </ul>
+        <p>You can view and revoke these permissions anytime from your <a href="https://myaccount.google.com/permissions" target="_blank">Google Account settings</a> or your Google Cloud Console.</p>
+      </section>
+
+      <section class="section">
+        <h2>Third-Party Services</h2>
+        <p>The extension includes an optional "Buy me a coffee" donation feature powered by Ko-fi. If you choose to use it:</p>
+        <ul>
+          <li>Ko-fi's own privacy policy applies to donations</li>
+          <li>This feature is entirely optional</li>
+          <li>No data is shared unless you actively make a donation</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Data Security</h2>
+        <p>Your data is protected by multiple layers:</p>
+        <ul>
+          <li><strong>Chrome's extension sandboxing</strong> — Isolated from other extensions and websites</li>
+          <li><strong>OAuth 2.0</strong> — Industry-standard secure authentication</li>
+          <li><strong>HTTPS only</strong> — All API communication is encrypted</li>
+          <li><strong>Local storage only</strong> — Data never leaves your device</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Your Rights</h2>
+        <p>You have complete control:</p>
+        <ul>
+          <li><strong>View</strong> — See all stored data in the extension's History and Settings</li>
+          <li><strong>Export</strong> — Download your forward history as CSV</li>
+          <li><strong>Delete</strong> — Clear history in the extension or uninstall to remove everything</li>
+          <li><strong>Revoke</strong> — Remove API access from your Google Cloud Console anytime</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Children's Privacy</h2>
+        <p>This extension is not intended for children under 13 years of age. We do not knowingly collect information from children.</p>
+      </section>
+
+      <section class="section">
+        <h2>Changes to This Policy</h2>
+        <p>If we make changes to this privacy policy, we will update the "Last updated" date at the top. For significant changes, we'll include a note in the extension's update changelog.</p>
+      </section>
+
+      <section class="section">
+        <h2>Contact</h2>
+        <p>Questions about this privacy policy or the extension?</p>
+        <p>Email: <a href="mailto:bulkforwardforg@gmail.com">bulkforwardforg@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      <p><strong>Bulk Forward for Gmail</strong></p>
+      <p>A privacy-first email forwarding tool</p>
+      <p><a href="mailto:bulkforwardforg@gmail.com">Contact Us</a></p>
+    </footer>
+  </div>
+</body>
+</html>
